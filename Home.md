@@ -1,0 +1,3 @@
+Welcome to the Additions API wiki! This will be a written transcript of the upcoming video on how to code a plugin for the Additions API. Since this Wiki is far from complete, if you have any questions, I urge you to contact me via PM on the Spigot Forums or on the Discord Server at https://discord.gg/Gvu2x5y.<br> 
+You can also find full documentation on the plugin's classes and their functions by visiting https://chrismin13.github.io/AdditionsAPI/index.html.<br>
+Happy coding!
