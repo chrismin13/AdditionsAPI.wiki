@@ -1,5 +1,5 @@
 **Before you start**
-* Introduction
+* [Introduction](https://github.com/chrismin13/AdditionsAPI/wiki/Introduction)
 * Setting up your workspace
 
 **Creating and editing Custom Items**
