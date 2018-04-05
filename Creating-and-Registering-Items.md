@@ -1,6 +1,6 @@
-In order to create a Custom Item, you must first pick the Custom Item Type that you will be using, then create the Custom Item's Class and specify its properties, and, finally, register it during the initialization period. This page will contain all the info you need to do that.
+In order to create a Custom Item, you must first pick the Custom Item Type that you will be using, then create the Custom Item's Class and specify its properties, and, finally, register it during the initialization period. This page will contain all the info you need to do that.<br><br>
 
-###Choosing the Custom Item Type
+### Choosing the Custom Item Type
 
 The Additions API contains individual classes that makes it easier to code for a specific Item Type. These are split up into two types: the plain Custom Items, which do not contain a texture, and the Textured Custom Items. All the classes that are available are the following:
 
@@ -32,6 +32,45 @@ Using these classes, you can create Custom Armor pieces that are based off of le
 
 #### Custom Bow
 
-Using these classes, you can create Custom Bows and then use Custom Events to detect arrows shot by the Custom Bow. You can also use the Custom Textured Bow to add a textures to all 4 states of a bow.
+Using these classes, you can create Custom Bows and then use Custom Events to detect arrows shot by the Custom Bow. You can also use the Custom Textured Bow to add a textures to all 4 states of a bow. <br>
 
- 
+<br><br>
+
+Once you have chosen your Custom Item Type, you are ready to move on to creating the Custom Item itself.<br><br>
+
+### Creating a Plain Custom Item
+
+Custom Items can be created any way you want, either in line by using `CustomItem cItem = new CustomItem()`  or by creating their own classes and extending CustomItem. I recommend the latter, as it allows you to check the instance of the Custom Item when using events and easily detect if a Custom Item is of a certain type.<br><br>
+
+First off, create your Custom Item Class. In this example, I'll call it the Tutorial Item. I'll make a package named `items` and create the `TutorialItem.java` class file inside of that package. Once the class is ready, add `extends CustomItem` to inherit all the Custom Item properties. Eclipse will inform you that there is an error, so add the constructor that Eclipse requires. It should end up looking like this:
+
+```java
+public class TutorialItem extends CustomItem {
+
+	public TutorialItem(Material material, int amount, short durability, String idName) {
+		super(material, amount, durability, idName);
+		// TODO Auto-generated constructor stub
+	}
+
+}
+```
+
+Since we will be specifying all of the Custom Item's properties in this class, go ahead and remove the Constructor's arguments.  It should look like this:
+
+```java
+public TutorialItem() {
+	super(material, amount, durability, idName);
+}
+```
+
+Now, you must specify the initial properties of the Custom Item. You will need to specify:
+
+- **material**: The Material upon which the Custom Item will be based. Keep in mind that the Custom Item will be inheriting the Material's abilities.
+
+- **amount**: The amount of items in the Item Stack when given in game. The Additions API is currently untested for any value other than 1, so please use 1 as your amount.
+
+- **durability**: How many durability points will be taken off the Material.
+
+- **idName**: The Unique ID that lets the API know which item is which. This must be similar to `plugin_name:item_name`, just like Vanilla Minecraft uses `minecraft:item_name` for its items. It is recommended that all items from your plugin use the same `plugin_name`.<br>
+<br>
+In my case, I will be using `Material.
