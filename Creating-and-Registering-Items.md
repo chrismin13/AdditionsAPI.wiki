@@ -73,4 +73,28 @@ Now, you must specify the initial properties of the Custom Item. You will need t
 
 - **idName**: The Unique ID that lets the API know which item is which. This must be similar to `plugin_name:item_name`, just like Vanilla Minecraft uses `minecraft:item_name` for its items. It is recommended that all items from your plugin use the same `plugin_name`.<br>
 <br>
-In my case, I will be using `Material.
+In my case, I will be using `Material.WATCH` for the material, `1` for the amount, `(short) 0` for the durability and `tutorial_additions:tutorial_item` for the idName. In the end, it should look like this:
+```java
+public TutorialItem() {
+	super(Material.WATCH, 1, (short) 0, "tutorial_additions:tutorial_item");
+}
+```
+
+At this point, you are free to do whatever you want with the item! There are many methods that you can use to change all kinds of properties of the Custom Item. For a full list and description of them, click [here](https://chrismin13.github.io/AdditionsAPI/com/chrismin13/additionsapi/items/CustomItem.html) to go to visit the JavaDoc. I will be changing the name, the lore and I'll be adding a Fortune 3 enchantment, but you can do whatever you want! Here's how my code ended up looking like:
+
+```java
+public TutorialItem() {
+	super(Material.WATCH, 1, (short) 0, "tutorial_additions:tutorial_item");
+	
+	// Sets the Custom Item's name - it won't be in italic, it'll be plain white!
+	setDisplayName("Timeman's Watch");
+	// The CustomItem's lore - it has two lines and will be displayed in grey.
+	setLore(Arrays.asList("This is an old watch", "made by Timeman's friend."));
+	// This is a Fortune 3 Enchantment.
+	addEnchantment(Enchantment.LOOT_BONUS_BLOCKS, 3);
+}
+```
+
+Your Custom Item is ready! You might be interested in also adding a Recipe so that your players can craft the item. If so, choose the Custom Recipes tutorial on the right to check out how you can add Shaped Crafting Recipes, Shapeless Crafting Recipes and Furnace Recipes. <br><br>
+
+While your Custom Item is ready, the Additions API still doesn't know that it should load it. In order to tell it to do so, skip to the "Initializing the Custom Items" section below!
