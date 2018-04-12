@@ -207,7 +207,7 @@ Custom Tools and Custom Textured Tools are exactly the same as all other Custom 
 
 Once you have your Custom Items and their resource pack, if any, ready, you are ready to move on to the initialization phase. Here, you'll be telling the Additions API where your Resource Pack ZIP File is and which Custom Items it should load.<br>
 
-Start off by creating a Class where you'll be implementing Listener, then register it in your main class. If you haven't done so already, then you skipped the Setting up your workspace <-- ADD A LINK tutorial, so go ahead and follow that to create and register the class. In my case, I called the class `Items.java`. Within that class, you must create a listener that listens for the Additions API initialization. Your code should look like this:
+Start off by creating a Class where you'll be implementing Listener, then register it in your main class. If you haven't done so already, then you skipped the [Setting up your workspace](https://github.com/chrismin13/AdditionsAPI/wiki/Setting-up-your-workspace) tutorial, so go ahead and follow that to create and register the class. In my case, I called the class `Items.java`. Within that class, you must create a listener that listens for the Additions API initialization. Your code should look like this:
 
 ```java
 public class Items implements Listener {
@@ -220,7 +220,7 @@ public class Items implements Listener {
 }
 ```
 
-If your Custom Items require a Resource Pack, then you can tell the Additions API where it is by using the `addResourcePackFromPlugin` method. This will require an instance of your plugin, so if you haven't already configured that in your main class by following the Setting up your workspace <-- ADD A LINK tutorial, then do it now. In my case, this is the code I used:
+If your Custom Items require a Resource Pack, then you can tell the Additions API where it is by using the `addResourcePackFromPlugin` method. This will require an instance of your plugin, so if you haven't already configured that in your main class by following the [Setting up your workspace](https://github.com/chrismin13/AdditionsAPI/wiki/Setting-up-your-workspace) tutorial, then do it now. In my case, this is the code I used:
 
 ```java
 @EventHandler
