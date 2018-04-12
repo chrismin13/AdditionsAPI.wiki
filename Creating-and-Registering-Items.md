@@ -72,8 +72,8 @@ Now, you must specify the initial properties of the Custom Item. You will need t
 - **durability**: How many durability points will be taken off the Material.
 
 - **idName**: The Unique ID that lets the API know which item is which. This must be similar to `"plugin_name:item_name"`, just like Vanilla Minecraft uses `minecraft:item_name` for its items. It is recommended that all items from your plugin use the same `plugin_name`.<br>
-
 <br>
+
 In my case, I will be using `Material.WATCH` for the material, `1` for the amount, `(short) 0` for the durability and `"tutorial_additions:tutorial_item"` for the idName. In the end, it should look like this:
 ```java
 public TutorialItem() {
