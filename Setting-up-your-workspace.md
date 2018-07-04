@@ -40,7 +40,7 @@ If we go ahead and open up our project, we can see that Maven has already genera
     <dependency>
         <groupId>com.chrismin13</groupId>
         <artifactId>AdditionsAPI</artifactId>
-        <version>1.2.9-SNAPSHOT</version>
+        <version>1.3.0-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
