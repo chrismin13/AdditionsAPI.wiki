@@ -1,5 +1,5 @@
 Welcome to the Additions API wiki! The first two pages will be a written transcript of the upcoming video on how to code a plugin for the Additions API, the rest will just be information on the plugin. Since this Wiki is far from complete, if you have any questions, I urge you to contact me via PM on the Spigot Forums or on the Discord Server at https://discord.gg/Gvu2x5y.<br><br>
 You can also find full documentation on the plugin's classes and their functions by visiting https://chrismin13.github.io/AdditionsAPI/index.html.<br><br>
 There's also a YouTube Tutorial by Ticxo on how to get started with the API and create some basic Custom Items and Custom Items with Custom Textues and Models.<br><br>
-![YouTube Video](https://img.youtube.com/vi/SLhudmYgmsQ/0.jpg)https://www.youtube.com/watch?v=SLhudmYgmsQ<br><br>
+[![Additions API Tutorial by Ticxo](https://img.youtube.com/vi/SLhudmYgmsQ/0.jpg)](https://www.youtube.com/watch?v=SLhudmYgmsQ "Additions API Tutorial by Ticxo")<br><br>
 Happy coding!
